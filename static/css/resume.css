@@ -1,0 +1,70 @@
+/* ===== RESUME PAGE ===== */
+.resume-header {
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 120px 0 60px;
+    text-align: center;
+}
+
+.resume-header h1 {
+    color: #fff;
+}
+
+.resume-header .lead {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.resume-header .divider {
+    background-color: var(--secondary-color);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.resume-header .btn {
+    margin-top: 1rem;
+}
+
+.timeline-section {
+    padding: 80px 0;
+    background-color: var(--light-color);
+}
+
+.timeline {
+    position: relative;
+    padding: 30px 0;
+}
+
+.timeline:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 20px;
+    width: 2px;
+    background-color: rgba(30, 58, 138, 0.2);
+}
+
+.timeline-item {
+    position: relative;
+    padding-left: 50px;
+    margin-bottom: 30px;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: 12px;
+    top: 5px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: var(--primary-color);
+    border: 3px solid rgba(255, 255, 255, 0.9);
+    box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.2);
+    z-index: 1;
+}
+
+.timeline-content {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow:

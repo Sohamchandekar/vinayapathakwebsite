@@ -1,0 +1,242 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="finance-pattern-overlay"></div>
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 hero-text">
+                <h1 class="animate-up">Hi, I'm <span class="highlight">Vinaya Pathak</span></h1>
+                <h2 class="animate-up delay-1">Financial Analyst & Investment Specialist</h2>
+                <p class="animate-up delay-2">I help individuals and businesses make informed financial decisions through data-driven analysis and strategic investment planning.</p>
+                <div class="hero-buttons animate-up delay-3">
+                    <a href="{{ url_for('resume') }}" class="btn btn-primary">View Resume</a>
+                    <a href="{{ url_for('contact') }}" class="btn btn-outline-primary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="col-lg-6 hero-image animate-up delay-2">
+                <img src="{{ url_for('static', filename='images/vinaya.jpg') }}" alt="Your Name" class="img-fluid profile-image">
+                <div class="finance-icon icon-1"><i class="fas fa-chart-line"></i></div>
+                <div class="finance-icon icon-2"><i class="fas fa-coins"></i></div>
+                <div class="finance-icon icon-3"><i class="fas fa-dollar-sign"></i></div>
+                <div class="finance-icon icon-4"><i class="fas fa-percentage"></i></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="about-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 text-center">
+                <h2 class="section-title">About Me</h2>
+                <div class="divider"><span></span></div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="about-text">
+                    <h3>Passion for Finance</h3>
+                    <p>With a deep-rooted passion for <b> financial markets </b> and investment strategies, I have dedicated my career to the dynamic world of real estate finance. My focus lies in understanding the intricate financial dynamics that drive the real estate sector. I thrive on delivering precise and insightful estimations and analyses of construction project costs, ensuring that my clients are well-equipped to make informed decisions in a complex financial landscape.</p>
+                    <h3>My Approach</h3>
+                    <p>I believe in a holistic approach to solving business problems, where every number tells a story. By combining quantitative methods with qualitative insights, I develop comprehensive financial strategies tailored to meet the specific needs and objectives of my clients. My commitment to a data-driven methodology allows me to focus on accuracy and organization, ensuring that every project is executed with simplicity, timeliness, and a dedication to quality delivery.</p>
+
+                    <h3>Professional Philosophy</h3>
+                    <p>My philosophy is centered on transparency, integrity, and continuous learning. I'm committed to staying current with market trends and economic developments to provide informed recommendations and solutions.</p>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="expertise-box">
+                    <h3>Core Expertise</h3>
+                    <div class="expertise-list">
+                        <div class="expertise-item">
+                            <div class="expertise-icon">
+                                <i class="fas fa-chart-pie"></i>
+                            </div>
+                            <div class="expertise-content">
+                                <h4>Investment Analysis</h4>
+                                <p>I specialize in evaluating investment opportunities through comprehensive risk-return analysis. By understanding my clients' requirements and their risk tolerance, I am able to formulate custom investment strategies that align with their financial goals. I also blend client investments across multiple channels to maximize returns and optimize portfolio performance.</p>
+                            </div>
+                        </div>
+                        <div class="expertise-item">
+                            <div class="expertise-icon">
+                                <i class="fas fa-calculator"></i>
+                            </div>
+                            <div class="expertise-content">
+                                <h4>Financial Modeling</h4>
+                                <p>BI excel in building sophisticated financial models for forecasting and valuation. Whether it's understanding project investment metrics or constructing detailed cash flow analyses, I have the expertise to cover all aspects of financial modeling, ensuring that my clients have a clear picture of their financial landscape.</p>
+                            </div>
+                        </div>
+                        <div class="expertise-item">
+                            <div class="expertise-icon">
+                                <i class="fas fa-balance-scale"></i>
+                            </div>
+                            <div class="expertise-content">
+                                <h4>Real Estate Compliance</h4>
+                                <p>With a strong knowledge of real estate projects, I provide valuable consulting services to help clients manage their working expenditure accounts and navigate financial compliance requirements. From understanding Form 3 to ensuring adherence to regulatory standards, I am dedicated to guiding clients through the complexities of real estate finance.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="stats-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 col-6">
+                <div class="stat-box">
+                    <div class="stat-icon"><i class="fas fa-briefcase"></i></div>
+                    <h3 class="stat-number count" data-count="4">0</h3>
+                    <p class="stat-title">Years Experience</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="stat-box">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <h3 class="stat-number count" data-count="50">0</h3>
+                    <p class="stat-title">Clients Served</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="stat-box">
+                    <div class="stat-icon"><i class="fas fa-project-diagram"></i></div>
+                    <h3 class="stat-number count" data-count="30">0</h3>
+                    <p class="stat-title">Projects Completed</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="stat-box">
+                    <div class="stat-icon"><i class="fas fa-award"></i></div>
+                    <h3 class="stat-number count" data-count="3+">0</h3>
+                    <p class="stat-title">Certifications</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 text-center">
+                <h2 class="section-title">What Clients Say</h2>
+                <div class="divider"><span></span></div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-12">
+                <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="testimonial-box">
+                                <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                                <p class="testimonial-text">"Your financial guidance has been instrumental in helping our company navigate market uncertainties and achieve sustainable growth."</p>
+                                <div class="client-info">
+                                    <h4>John Smith</h4>
+                                    <p>CEO, Smith Enterprises</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="testimonial-box">
+                                <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                                <p class="testimonial-text">"The financial models and investment strategies you developed have significantly improved our portfolio performance and risk management."</p>
+                                <div class="client-info">
+                                    <h4>Emily Johnson</h4>
+                                    <p>CFO, Johnson Industries</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="testimonial-box">
+                                <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                                <p class="testimonial-text">"Your analytical approach and clear communication have made complex financial concepts accessible and actionable for our entire team."</p>
+                                <div class="client-info">
+                                    <h4>Michael Brown</h4>
+                                    <p>Director, Brown Financial Group</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action Section -->
+<section class="cta-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 offset-lg-2 text-center">
+                <h2>Let's Work Together</h2>
+                <p>Whether you're looking for financial analysis, investment strategies, or portfolio management, I'm here to help you achieve your financial goals.</p>
+                <a href="{{ url_for('contact') }}" class="btn btn-primary btn-lg">Contact Me</a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+    // Counter Animation
+    document.addEventListener('DOMContentLoaded', function() {
+        const countElements = document.querySelectorAll('.count');
+
+        function animateCounter(el) {
+            const final = parseInt(el.getAttribute('data-count'));
+            const duration = 2000; // milliseconds
+            const step = Math.ceil(final / (duration / 50));
+            let current = 0;
+
+            const timer = setInterval(function() {
+                current += step;
+                if (current >= final) {
+                    clearInterval(timer);
+                    el.textContent = final;
+                } else {
+                    el.textContent = current;
+                }
+            }, 50);
+        }
+
+        // Use Intersection Observer to trigger animation when element is in view
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounter(entry.target);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        countElements.forEach(el => {
+            observer.observe(el);
+        });
+    });
+</script>
+{% endblock %}

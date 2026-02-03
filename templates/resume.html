@@ -1,0 +1,120 @@
+{% extends "base.html" %}
+
+{% block title %}Resume{% endblock %}
+
+{% block content %}
+<!-- Resume Header Section -->
+<section class="resume-header">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 text-center">
+                <h1 class="page-title">My Resume</h1>
+                <div class="divider"><span></span></div>
+                <p class="lead">An overview of my professional journey and skills in finance</p>
+                <a href="{{ url_for('static', filename='files/vinaya-resume.pdf') }}" class="btn btn-outline-primary" target="_blank" download id="download-resume">
+                    <i class="fas fa-download me-2"></i> Download PDF Resume
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Experience Timeline Section -->
+<section class="timeline-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6">
+                <h2 class="section-title"><i class="fas fa-briefcase me-3"></i>Work Experience</h2>
+                <div class="timeline">
+                    {% for job in experience %}
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>{{ job.position }}</h3>
+                            <h4>{{ job.company }}</h4>
+                            <p class="timeline-date"><i class="far fa-calendar-alt me-2"></i>{{ job.period }}</p>
+                            <p>{{ job.description | safe }}</p>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <h2 class="section-title"><i class="fas fa-graduation-cap me-3"></i>Education</h2>
+                <div class="timeline">
+                    {% for edu in education %}
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>{{ edu.degree }}</h3>
+                            <h4>{{ edu.institution }}</h4>
+                            <p class="timeline-date"><i class="far fa-calendar-alt me-2"></i>{{ edu.period }}</p>
+                            <p>{{ edu.description }}</p>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section class="skills-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <h2 class="section-title text-center"><i class="fas fa-cogs me-3"></i>Professional Skills</h2>
+                <div class="divider center-divider"><span></span></div>
+            </div>
+        </div>
+        <div class="row">
+            {% for skill in skills %}
+            <div class="col-md-6">
+                <div class="skill-item">
+                    <div class="skill-info">
+                        <h4 class="skill-name">{{ skill.name }}</h4>
+                        <span class="skill-percentage">{{ skill.level }}%</span>
+                    </div>
+                    <div class="progress">
+                        <div class="progress-bar" role="progressbar" style="width: {{ skill.level }}%" aria-valuenow="{{ skill.level }}" aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- Certifications Section -->
+<section class="certifications-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <h2 class="section-title text-center"><i class="fas fa-certificate me-3"></i>Certifications</h2>
+                <div class="divider center-divider"><span></span></div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="cert-box">
+                    <div class="cert-icon"><i class="fas fa-award"></i></div>
+                    <h4>Tally Certified</h4>
+                    <p>Tally Solutions Pvt Ltd</p>
+                    <span class="cert-year">2018</span>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="cert-box">
+                    <div class="cert-icon"><i class="fas fa-award"></i></div>
+                    <h4>Human Resources Management</h4>
+                    <p>Indian Institute of Technology, Kharagpur</p>
+                    <span class="cert-year">2017</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+{% endblock %}
